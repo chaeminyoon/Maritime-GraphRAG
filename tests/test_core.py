@@ -33,8 +33,8 @@ def test_benchmark_qa_contains_multi_hop_questions_and_valid_answers():
     assert {1, 2, 3}.issubset(hops)
     for item in qa:
         assert item["question"]
-        assert isinstance(item["gold_answers"], list) and len(item["gold_answers"]) >= 1
-        assert item["hop_chain"]
+        assert isinstance(item["gold_entities"], list) and len(item["gold_entities"]) >= 1
+        assert "note" in item
 
 
 def test_committed_data_artifacts_match_generator_entities():

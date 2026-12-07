@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white" alt="FastAPI">
   <img src="https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black" alt="React">
   <img src="https://img.shields.io/badge/Benchmark-0.70%E2%86%920.90-green.svg" alt="Benchmark">
+  [![CI](https://github.com/chaeminyoon/Maritime-GraphRAG/actions/workflows/ci.yml/badge.svg)](https://github.com/chaeminyoon/Maritime-GraphRAG/actions/workflows/ci.yml)
 </p>
 
 해양 산업의 질문은 본질적으로 관계형입니다: *"부산항에 컨테이너선을 기항시키는
